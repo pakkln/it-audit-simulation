@@ -1,0 +1,5 @@
+control_id,control_name,population,exception_count,exception_rate_pct,qualification,likelihood,impact,risk_score,risk_rating
+C01,User access deprovisioning,16,4,25.0,Based on 16 potential leavers; HR verification required.,2,3,6,High
+C02,Segregation of duties,1000,4,0.4,Maker and Checker assignments are simulated.,2,3,6,High
+C03,Approval limits,1000,283,28.3,Approval limits are simulated in USD.,2,3,6,High
+C04,Transaction ID integrity,1000,3,0.3,Sequence gaps are reported separately.,2,2,4,Medium

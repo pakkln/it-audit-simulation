@@ -1,0 +1,15 @@
+# Local datasets and detailed audit evidence
+data/
+evidence/
+evidence.zip
+
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# Credentials
+.env
+
+# macOS
+.DS_Store
