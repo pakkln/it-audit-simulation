@@ -51,6 +51,8 @@ Both datasets are synthetic. Original datasets and detailed exception evidence a
 
 Users should obtain the datasets from their respective providers and comply with the applicable license terms.
 
+To respect dataset licensing and redistribution restrictions, source datasets and detailed exception evidence are excluded from this repository. Aggregate control testing results are provided for review without requiring notebook execution.
+
 ## Reproduction
 
 1. Obtain CERT r4.2 and IBM AML datasets from the official sources above. Review their applicable license terms.
