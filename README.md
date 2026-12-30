@@ -53,7 +53,11 @@ Users should obtain the datasets from their respective providers and comply with
 
 ## Reproduction
 
-1. Obtain the source datasets according to the instructions in Notebook 1.
+1. Obtain CERT r4.2 and IBM AML datasets from the official sources above. Review their applicable license terms.
+   Place the following files in a `data/` folder in the notebook runtime's working directory:
+   - `2010-11.csv` (CERT LDAP)
+   - `2010-12.csv` (CERT LDAP)
+   - `HI-Small_Trans.csv` (IBM AML)
 2. Open Notebook 1 in Google Colab and run all cells.
 3. Download the generated evidence.zip file.
 4. Open Notebook 2 and upload evidence.zip when prompted.
@@ -65,7 +69,7 @@ Install the dependencies listed in requirements.txt if needed.
 
 - Employment and system account statuses are simulated for control testing.
 - Maker and Checker assignments, approval limits and transaction IDs are simulated.
-- Transaction amounts are not representative of a real Thai pawn company.
+- Transaction amounts are not representative of actual financial services operations.
 - Financial exposure measurements do not represent confirmed financial losses.
 - Risk ratings are illustrative, calculated as likelihood multiplied by impact.
 - The results do not establish actual control effectiveness or verified root causes.
