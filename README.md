@@ -1,10 +1,13 @@
-# SiamPledge IT Audit
+# IT Audit Simulation
 
 ## Project Overview
 
-This project simulates an IT audit engagement for SiamPledge Co., a fictional Thai pawn and loan company.
+This project simulates an IT audit engagement for a fictional
+financial services company.
 
-The objective is to demonstrate how Python, pandas and SQL can be used for data preparation, control testing, evidence validation and audit reporting.
+The objective is to demonstrate how Python, pandas and SQL
+can be used for data preparation, IT control testing,
+evidence validation and audit reporting.
 
 ## Audit Objectives
 
